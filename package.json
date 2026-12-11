@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/octotask/sandbox#readme",
   "dependencies": {
-    "@octokit/action": "^2.0.2"
+    "@octokit/action": "^8.0.4"
   }
 }
