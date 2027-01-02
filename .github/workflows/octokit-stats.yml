@@ -3,6 +3,8 @@ on:
   schedule:
     # https://crontab.guru/every-5-minutes
     - cron: "0 0 * * *"
+permissions:
+  contents: write
 jobs:
   updateOctokitStats:
     runs-on: ubuntu-latest
