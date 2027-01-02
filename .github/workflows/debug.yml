@@ -1,6 +1,8 @@
 # Debugging https://github.com/octokit/rest.js/issues/1656
 name: PR Debug
 on: push
+permissions:
+  contents: read
 jobs:
   debug:
     runs-on: ubuntu-latest
